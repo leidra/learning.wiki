@@ -2,7 +2,9 @@
 ## Architecture
 ### Hexagonal architecture
 * Infrastructure
+
 Third party implementations, usually I/O operations
+
 * Application
 
 * Domain
